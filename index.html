@@ -400,6 +400,7 @@
         .faq-question:hover h3 {
             color: #4C50D4;
         }
+        .contact-email::before { content: attr(data-u) "\40" attr(data-d); }
     </style>
 </head>
 <body class="bg-white">
@@ -765,7 +766,7 @@
         <div class="container mx-auto px-6 lg:px-12">
             <div class="max-w-4xl mx-auto bg-gray-50 rounded-2xl shadow-xl p-8 lg:p-10 border border-gray-100">
                 <h2 class="text-3xl lg:text-4xl font-bold text-gray-800 text-center mb-4">Cotiza tu espacio de almacenaje o patio</h2>
-                <p class="text-center text-gray-500 mb-8">Contáctanos en <a href="mailto:info@loginco.com.mx" class="text-accent font-medium">info@loginco.com.mx</a> o al <a href="tel:+527535377838" class="text-accent font-medium">+52 753 537 7838</a></p>
+                <p class="text-center text-gray-500 mb-8">Contáctanos en <a href="https://www.loginco.com.mx/contacto/" class="text-accent font-medium"><span class="contact-email" data-u="info" data-d="loginco.com.mx"></span></a> o al <a href="tel:+527535377838" class="text-accent font-medium">+52 753 537 7838</a></p>
                 <form id="quote-form" class="space-y-6" novalidate>
                     <div class="grid md:grid-cols-2 gap-5">
                         <div><label class="block text-gray-700 font-medium mb-2">Tipo de servicio *</label>
@@ -847,7 +848,7 @@
                     <h3 class="text-white font-bold text-md mb-4">Contacto</h3>
                     <ul class="space-y-2 text-sm">
                         <li><i class="fas fa-phone-alt text-accent mr-2"></i> +52 753 537 7838</li>
-                        <li><i class="fas fa-envelope text-accent mr-2"></i> info@loginco.com.mx</li>
+                        <li><i class="fas fa-envelope text-accent mr-2"></i> <span class="contact-email" data-u="info" data-d="loginco.com.mx"></span></li>
                         <li><i class="fas fa-map-marker-alt text-accent mr-2"></i> Av. Río Tepalcatepec No. 48, Col. 1er Sector de FIDELAC, Lázaro Cárdenas, Mich. 60950</li>
                     </ul>
                 </div>
